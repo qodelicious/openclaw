@@ -1,0 +1,10 @@
+Base (194acc48e)
+AssertionError: expected [] to deeply equal [ Array(1) ]
+-   "Your profile is busy. Wait for it to finish, then choose the image again.",
++ []
+ Test Files  1 failed (1)
+      Tests  1 failed (1)
+
+Patched checkout
+ Test Files  3 passed (3)
+      Tests  16 passed (16)
